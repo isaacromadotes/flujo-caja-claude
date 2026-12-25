@@ -1,0 +1,20 @@
+# Datos del usuario: nunca se suben
+output/
+/*.xlsx
+/*.csv
+/*.n43
+/extractos/
+/ejemplos/*
+!/ejemplos/empresa-inventada/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
