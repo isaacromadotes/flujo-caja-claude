@@ -1,3 +1,3 @@
--r skills/pool-bancario/scripts/requirements.txt
+-r skills/flujo-caja/scripts/requirements.txt
 pytest>=8
 xlwt>=1.3
